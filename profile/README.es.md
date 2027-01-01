@@ -23,4 +23,13 @@ Somos un estudio de software de Alicante. Creamos IA que funciona en equipos tuy
 </tr>
 </table>
 
+## Hardware abierto
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/FeanorsCodeSL/vilya"><img src="https://raw.githubusercontent.com/FeanorsCodeSL/.github/main/profile/images/es-vilya.png" alt="Dos torres de carcasas Vilya"></a></td>
+<td width="50%" valign="top"><b><a href="https://github.com/FeanorsCodeSL/vilya">Vilya</a></b> es una carcasa para el DGX Spark que puedes imprimir en 3D. Dos ventiladores silenciosos le llevan aire filtrado, y las carcasas se apilan. Los archivos, la lista de piezas y los manuales animados son de uso libre (en inglés).<br><br><a href="https://github.com/FeanorsCodeSL/vilya/blob/main/docs/printing.md">Imprímela</a> · <a href="https://github.com/FeanorsCodeSL/vilya/blob/main/docs/assembly.md">Móntala</a> · <a href="https://github.com/FeanorsCodeSL/vilya/blob/main/docs/installation.md">Instala tu Spark</a></td>
+</tr>
+</table>
+
 ¿Vendes o instalas equipos de IA local? [Escríbenos](mailto:info@feanorscode.com).
