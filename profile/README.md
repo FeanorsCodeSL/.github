@@ -23,4 +23,13 @@ We are a software studio in Alicante, Spain. We build AI that runs on machines y
 </tr>
 </table>
 
+## Open hardware
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/FeanorsCodeSL/vilya"><img src="https://raw.githubusercontent.com/FeanorsCodeSL/.github/main/profile/images/en-vilya.png" alt="Two stacks of Vilya cases"></a></td>
+<td width="50%" valign="top"><b><a href="https://github.com/FeanorsCodeSL/vilya">Vilya</a></b> is a case you can print for the DGX Spark. Two quiet fans push filtered air over the machine, and the cases stack. The files, the parts list and animated build manuals are free to use.<br><br><a href="https://github.com/FeanorsCodeSL/vilya/blob/main/docs/printing.md">Print it</a> · <a href="https://github.com/FeanorsCodeSL/vilya/blob/main/docs/assembly.md">Build it</a> · <a href="https://github.com/FeanorsCodeSL/vilya/blob/main/docs/installation.md">Install your Spark</a></td>
+</tr>
+</table>
+
 Do you sell or install local AI hardware? [Write to us](mailto:info@feanorscode.com).
